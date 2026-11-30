@@ -1,0 +1,59 @@
+[
+  {
+    "id": "launch",
+    "at": "+5m",
+    "platforms": "all",
+    "campaign": "launch-week",
+    "text": "Today we're launching ACME Insights: one dashboard that shows which marketing channel actually brings revenue, not just clicks. Built after 40 interviews with e-commerce founders who were tired of guessing. Early-bird pricing (30% off) runs until Friday. Try it free for 14 days, no card needed.",
+    "link": "https://acme.example/insights",
+    "link_title": "ACME Insights - see which channel brings revenue",
+    "hashtags": "marketing,ecommerce,analytics,startup",
+    "media": "media/launch.png|Dashboard screenshot showing revenue by marketing channel"
+  },
+  {
+    "id": "lessons-thread",
+    "at": "+35m",
+    "platforms": "x,bluesky,mastodon",
+    "campaign": "launch-week",
+    "text": "5 things we learned from 40 founder interviews before building ACME Insights. 1. Most stores track clicks, but only 1 in 5 can tie a sale back to the post that caused it. 2. Founders check numbers on their phone at 7am, so reports must be short. 3. Attribution tools fail when they need a developer to install. 4. Weekly summaries beat real-time dashboards nobody opens. 5. Trust comes from showing the raw numbers next to the chart. Full write-up: https://acme.example/blog/40-interviews"
+  },
+  {
+    "id": "linkedin-story",
+    "at": "+60m",
+    "platforms": "acme-linkedin,acme-x",
+    "campaign": "launch-week",
+    "text": "Two years ago our founder spent a weekend in spreadsheets trying to answer one question: which of our 6 marketing channels was paying for itself?\n\nThe answer took 14 hours. That weekend became ACME Insights.\n\nWhat question about your marketing would you want answered in 10 seconds?",
+    "text_x": "It took our founder 14 hours of spreadsheets to learn which of 6 channels paid for itself. Now it takes 10 seconds. That's why we built ACME Insights."
+  },
+  {
+    "id": "weekly-tip",
+    "at": "+75m",
+    "platforms": "linkedin,mastodon",
+    "repeat": "7d",
+    "times": 4,
+    "campaign": "evergreen",
+    "text": "Weekly tip: tag every link you share with UTM parameters. Without them, social traffic shows up as \"direct\" and your best channel looks like it does nothing.",
+    "media": "media/tip.png|Illustration of a link with UTM tags"
+  },
+  {
+    "id": "partner-promo",
+    "at": "+100m",
+    "platforms": "telegram,facebook,zapier-instagram",
+    "status": "draft",
+    "campaign": "launch-week",
+    "text": "Our partners at Northwind Agency get early access to ACME Insights for their clients this week. Reply here or visit https://acme.example/partners to join the program.",
+    "media": "media/launch.png|ACME Insights dashboard"
+  },
+  {
+    "id": "tiktok-teaser",
+    "at": "+2h",
+    "platforms": "tiktok",
+    "text": "Teaser video coming soon"
+  },
+  {
+    "id": "old-post",
+    "at": "2024-01-01 09:00",
+    "platforms": "x",
+    "text": "This one is in the past and gets rejected at import"
+  }
+]

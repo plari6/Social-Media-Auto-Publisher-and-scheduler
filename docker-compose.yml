@@ -1,0 +1,10 @@
+services:
+  postpilot:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/data                 # SQLite: queue, delivery history, LinkedIn tokens
+      - ./:/work:ro                  # postpilot.config.json, calendar files, media/

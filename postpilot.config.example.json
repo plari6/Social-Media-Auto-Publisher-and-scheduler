@@ -1,0 +1,59 @@
+{
+  "timezone": "Europe/London",
+  "requireApproval": false,
+  "maxLateMinutes": 360,
+  "maxAttempts": 5,
+  "slots": ["Mon-Fri 09:00", "Mon-Fri 12:30", "Mon-Fri 17:30", "Sat 10:00"],
+  "utm": {
+    "enabled": true,
+    "source": "{platform}",
+    "medium": "social",
+    "campaign": "{campaign}",
+    "domains": ["example.com"]
+  },
+  "hashtags": { "x": 2, "linkedin": 5 },
+  "brand": {
+    "voice": "confident, helpful, plain English, no hype",
+    "avoid": ["revolutionary", "game-changer", "synergy"]
+  },
+  "accounts": [
+    {
+      "id": "company-linkedin",
+      "platform": "linkedin",
+      "label": "Company page",
+      "accessToken": "${LINKEDIN_ACCESS_TOKEN}",
+      "author": "${LINKEDIN_AUTHOR}"
+    },
+    {
+      "id": "company-x",
+      "platform": "x",
+      "label": "@company",
+      "apiKey": "${X_API_KEY}",
+      "apiSecret": "${X_API_SECRET}",
+      "accessToken": "${X_ACCESS_TOKEN}",
+      "accessSecret": "${X_ACCESS_SECRET}",
+      "dailyCap": 17,
+      "minGap": "30m"
+    },
+    {
+      "id": "company-bluesky",
+      "platform": "bluesky",
+      "identifier": "${BLUESKY_HANDLE}",
+      "appPassword": "${BLUESKY_APP_PASSWORD}",
+      "enabled": false
+    },
+    {
+      "id": "instagram-zapier",
+      "platform": "webhook",
+      "label": "Instagram via Zapier",
+      "network": "instagram",
+      "url": "${PUBLISH_WEBHOOK_URL}",
+      "secret": "${PUBLISH_WEBHOOK_SECRET}",
+      "enabled": false
+    }
+  ],
+  "alerts": {
+    "webhookUrl": "${ALERT_WEBHOOK_URL}",
+    "onPublish": false
+  }
+}

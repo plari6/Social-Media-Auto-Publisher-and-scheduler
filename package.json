@@ -1,0 +1,33 @@
+{
+  "name": "social-media-auto-publisher",
+  "version": "1.0.0",
+  "description": "Schedules and auto-publishes marketing posts to LinkedIn, X (Twitter), Bluesky, Mastodon, Telegram and Facebook Pages from one content calendar, with AI per-platform rewrites.",
+  "type": "module",
+  "bin": {
+    "postpilot": "bin/postpilot.js"
+  },
+  "scripts": {
+    "start": "node bin/postpilot.js start",
+    "run-due": "node bin/postpilot.js run",
+    "demo": "node bin/postpilot.js demo",
+    "test": "node --test --test-concurrency=1 \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "keywords": [
+    "social-media",
+    "scheduler",
+    "linkedin-api",
+    "twitter-api",
+    "x-api",
+    "bluesky",
+    "mastodon",
+    "node-cron",
+    "marketing-automation"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "node-cron": "^4.6.0"
+  }
+}
